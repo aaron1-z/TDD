@@ -1,0 +1,56 @@
+.admin-panel {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.admin-panel h1 {
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.admin-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.admin-form h2 {
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.admin-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.admin-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.admin-form .form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.admin-form .form-group input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.admin-sweet-card {
+  position: relative;
+}
+
+.admin-sweet-card .btn-block {
+  margin-top: 0.5rem;
+}
+
